@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sangeeth Night of Fayas &amp; Fathima</title>
-<meta name="description" content="Join us for the Sangeeth Night of Fayas &amp; Fathima, 28 December 2026, 6:00 PM at Pumpkin Retreats.">
+<title>Fayas &amp; Fathima Wedding Celebrations</title>
+<meta name="description" content="Wedding celebrations of Fayas &amp; Fathima: Nikkah 27 Dec, Sangeeth Night 28 Dec, Reception 29 Dec 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -46,7 +46,8 @@ p{margin:0}
 .cover.gone{opacity:0; transform:scale(1.06); pointer-events:none}
 .cover .lights{flex:none; padding-top:env(safe-area-inset-top,0px)}
 .cover-body{flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:0 20px calc(2rem + env(safe-area-inset-bottom,0px))}
-.cover .kicker{font-size:.78rem; letter-spacing:.32em; text-transform:uppercase; color:var(--ink-soft)}
+.cover .kicker{font-size:.74rem; letter-spacing:.26em; text-transform:uppercase; color:var(--ink-soft); max-width:26ch; line-height:1.8}
+.cover .event .amp{display:block; font-size:.55em; color:var(--rose); line-height:1.1}
 .cover .event{font-size:clamp(4rem, 19vw, 5.6rem); line-height:1; color:var(--marigold); margin:.4rem 0 .2rem; text-shadow:0 0 28px rgba(244,169,58,.45)}
 .cover .names{font-family:"Playfair Display", Georgia, serif; font-style:italic; font-size:clamp(1.6rem, 7vw, 2.1rem); color:var(--ink)}
 .cover .names span{color:var(--rose)}
@@ -174,6 +175,15 @@ footer .lights{margin:2rem -16px 0; transform:scaleY(-1)}
   .reveal{opacity:1; transform:none}
   .cover{transition:opacity .3s} .cover.gone{transform:none}
 }
+
+/* multiple tickets + checkboxes */
+.tickets{display:grid; gap:1.4rem}
+.ticket .town{font-size:.85rem; color:var(--ink-soft); margin-top:.1rem}
+.ticket.feature{border-color:rgba(244,169,58,.6); box-shadow:0 0 0 1px rgba(244,169,58,.25), 0 0 40px rgba(244,169,58,.14), 0 26px 60px rgba(0,0,0,.45)}
+.ticket:not(.feature) .tname{color:var(--gold)}
+.evs{display:flex; flex-wrap:wrap; gap:.6rem 1.1rem}
+.chk{display:inline-flex; align-items:center; gap:.45rem; font-size:.92rem; cursor:pointer}
+.chk input{width:19px; height:19px; accent-color:var(--marigold)}
 </style>
 </head>
 <body>
@@ -181,10 +191,9 @@ footer .lights{margin:2rem -16px 0; transform:scaleY(-1)}
 <div class="cover" id="cover">
   <svg class="lights" viewBox="0 0 400 92" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M-10 6 Q95 72 200 16 M200 16 Q305 72 410 6" fill="none" stroke="#6E5C7A" stroke-width="1.2"/><g class="bulb" style="animation-delay:-0.00s"><rect x="11.7" y="19.2" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="13.3" cy="27.2" rx="4.2" ry="5.6" fill="#F4A93A"/><ellipse cx="13.3" cy="27.2" rx="10" ry="11" fill="#F4A93A" opacity=".22"/></g><g class="bulb" style="animation-delay:-0.37s"><rect x="35.1" y="29.3" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="36.7" cy="37.3" rx="4.2" ry="5.6" fill="#E4577F"/><ellipse cx="36.7" cy="37.3" rx="10" ry="11" fill="#E4577F" opacity=".22"/></g><g class="bulb" style="animation-delay:-0.74s"><rect x="58.4" y="36.4" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="60.0" cy="44.4" rx="4.2" ry="5.6" fill="#F2CF7A"/><ellipse cx="60.0" cy="44.4" rx="10" ry="11" fill="#F2CF7A" opacity=".22"/></g><g class="bulb" style="animation-delay:-1.11s"><rect x="81.7" y="40.6" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="83.3" cy="48.6" rx="4.2" ry="5.6" fill="#FF8A5B"/><ellipse cx="83.3" cy="48.6" rx="10" ry="11" fill="#FF8A5B" opacity=".22"/></g><g class="bulb" style="animation-delay:-1.48s"><rect x="105.1" y="41.7" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="106.7" cy="49.7" rx="4.2" ry="5.6" fill="#F4A93A"/><ellipse cx="106.7" cy="49.7" rx="10" ry="11" fill="#F4A93A" opacity=".22"/></g><g class="bulb" style="animation-delay:-1.85s"><rect x="128.4" y="39.8" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="130.0" cy="47.8" rx="4.2" ry="5.6" fill="#E4577F"/><ellipse cx="130.0" cy="47.8" rx="10" ry="11" fill="#E4577F" opacity=".22"/></g><g class="bulb" style="animation-delay:-2.22s"><rect x="151.7" y="34.9" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="153.3" cy="42.9" rx="4.2" ry="5.6" fill="#F2CF7A"/><ellipse cx="153.3" cy="42.9" rx="10" ry="11" fill="#F2CF7A" opacity=".22"/></g><g class="bulb" style="animation-delay:-0.19s"><rect x="175.1" y="26.9" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="176.7" cy="34.9" rx="4.2" ry="5.6" fill="#FF8A5B"/><ellipse cx="176.7" cy="34.9" rx="10" ry="11" fill="#FF8A5B" opacity=".22"/></g><g class="bulb" style="animation-delay:-0.56s"><rect x="221.7" y="26.9" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="223.3" cy="34.9" rx="4.2" ry="5.6" fill="#F4A93A"/><ellipse cx="223.3" cy="34.9" rx="10" ry="11" fill="#F4A93A" opacity=".22"/></g><g class="bulb" style="animation-delay:-0.93s"><rect x="245.1" y="34.9" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="246.7" cy="42.9" rx="4.2" ry="5.6" fill="#E4577F"/><ellipse cx="246.7" cy="42.9" rx="10" ry="11" fill="#E4577F" opacity=".22"/></g><g class="bulb" style="animation-delay:-1.30s"><rect x="268.4" y="39.8" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="270.0" cy="47.8" rx="4.2" ry="5.6" fill="#F2CF7A"/><ellipse cx="270.0" cy="47.8" rx="10" ry="11" fill="#F2CF7A" opacity=".22"/></g><g class="bulb" style="animation-delay:-1.67s"><rect x="291.7" y="41.7" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="293.3" cy="49.7" rx="4.2" ry="5.6" fill="#FF8A5B"/><ellipse cx="293.3" cy="49.7" rx="10" ry="11" fill="#FF8A5B" opacity=".22"/></g><g class="bulb" style="animation-delay:-2.04s"><rect x="315.1" y="40.6" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="316.7" cy="48.6" rx="4.2" ry="5.6" fill="#F4A93A"/><ellipse cx="316.7" cy="48.6" rx="10" ry="11" fill="#F4A93A" opacity=".22"/></g><g class="bulb" style="animation-delay:-0.01s"><rect x="338.4" y="36.4" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="340.0" cy="44.4" rx="4.2" ry="5.6" fill="#E4577F"/><ellipse cx="340.0" cy="44.4" rx="10" ry="11" fill="#E4577F" opacity=".22"/></g><g class="bulb" style="animation-delay:-0.38s"><rect x="361.7" y="29.3" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="363.3" cy="37.3" rx="4.2" ry="5.6" fill="#F2CF7A"/><ellipse cx="363.3" cy="37.3" rx="10" ry="11" fill="#F2CF7A" opacity=".22"/></g><g class="bulb" style="animation-delay:-0.75s"><rect x="385.1" y="19.2" width="3.2" height="3" fill="#8C7A5A"/><ellipse cx="386.7" cy="27.2" rx="4.2" ry="5.6" fill="#FF8A5B"/><ellipse cx="386.7" cy="27.2" rx="10" ry="11" fill="#FF8A5B" opacity=".22"/></g></svg>
   <div class="cover-body">
-    <p class="kicker">You're invited to</p>
-    <p class="event script">Sangeeth Night</p>
-    <p class="names">Fayas <span>&amp;</span> Fathima</p>
-    <p class="when">28 December 2026, 6:00 PM</p>
+    <p class="kicker">You're invited to the wedding celebrations of</p>
+    <p class="event script">Fayas <span class="amp">&amp;</span> Fathima</p>
+    <p class="when">27 to 29 December 2026</p>
     <button class="enter" id="openBtn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
       Join the celebration
@@ -208,12 +217,12 @@ footer .lights{margin:2rem -16px 0; transform:scaleY(-1)}
     <p class="bis">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
     <p class="together">Together with their families</p>
     <h1 class="couple">Fayas <span class="amp">&amp;</span> Fathima</h1>
-    <p class="invite">invite you to an evening of music, dance and celebration</p>
+    <p class="invite">invite you to celebrate their wedding, with an evening of music, dance and joy</p>
     <p class="big-event script">Sangeeth Night</p>
     <div class="chips">
-      <span class="chip">Monday, 28 December 2026</span>
-      <span class="chip">6:00 PM onwards</span>
-      <span class="chip">Pumpkin Retreats</span>
+      <span class="chip">Nikkah &middot; 27 Dec</span>
+      <span class="chip">Sangeeth Night &middot; 28 Dec</span>
+      <span class="chip">Reception &middot; 29 Dec</span>
     </div>
   </div>
 
@@ -243,30 +252,68 @@ footer .lights{margin:2rem -16px 0; transform:scaleY(-1)}
   </section>
 
   <section aria-labelledby="ev">
-    <p class="label">Your pass to the party</p>
-    <h2 id="ev">The evening</h2>
-    <div class="ticket">
-      <div class="main">
-        <p class="admit">Admit with love</p>
-        <p class="tname script">Sangeeth Night</p>
-        <div class="row">
-          <div><p class="k">Date</p><p class="v">Monday<br>28 December 2026</p></div>
-          <div><p class="k">Time</p><p class="v">6:00 PM<br>onwards</p></div>
+    <p class="label">Your passes to the celebrations</p>
+    <h2 id="ev">The celebrations</h2>
+    <div class="tickets">
+      <div class="ticket">
+        <div class="main">
+          <p class="admit">The wedding</p>
+          <p class="tname script">Nikkah</p>
+          <div class="row">
+            <div><p class="k">Date</p><p class="v">Sunday<br>27 December 2026</p></div>
+            <div><p class="k">Time</p><p class="v">11:30 AM<br>to 12:00 PM</p></div>
+          </div>
+          <div class="venue"><p class="k">Venue</p><p class="v">Georgian Lake View Convention Centre</p><p class="town">Muhamma</p></div>
         </div>
-        <div class="venue"><p class="k">Venue</p><p class="v">Pumpkin Retreats</p></div>
+        <div class="stub">
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Georgian+Lake+View+Convention+Centre+Muhamma">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Get directions
+          </a>
+          <a class="cal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nikkah%20of%20Fayas%20%26%20Fathima&amp;dates=20261227T060000Z/20261227T063000Z&amp;location=Georgian%20Lake%20View%20Convention%20Centre%2C%20Muhamma&amp;details=Nikkah%20of%20Muhammed%20Fayas%20Khan%20and%20Dr.%20Fathima%20Nazar">Add to calendar</a>
+        </div>
       </div>
-      <div class="stub">
-        <a class="btn" target="_blank" rel="noopener" href="https://share.google/aK1VRSro1ewuqC7vE">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-          Get directions
-        </a>
-        <a class="cal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Sangeeth%20Night%20of%20Fayas%20%26%20Fathima&amp;dates=20261228T123000Z/20261228T163000Z&amp;location=Pumpkin%20Retreats&amp;details=Sangeeth%20Night%20of%20Muhammed%20Fayas%20Khan%20and%20Dr.%20Fathima%20Nazar.%20Directions%3A%20https%3A%2F%2Fshare.google%2FaK1VRSro1ewuqC7vE">Add to calendar</a>
+      <div class="ticket feature">
+        <div class="main">
+          <p class="admit">Admit with love</p>
+          <p class="tname script">Sangeeth Night</p>
+          <div class="row">
+            <div><p class="k">Date</p><p class="v">Monday<br>28 December 2026</p></div>
+            <div><p class="k">Time</p><p class="v">6:00 PM<br>onwards</p></div>
+          </div>
+          <div class="venue"><p class="k">Venue</p><p class="v">Pumpkin Retreats</p></div>
+        </div>
+        <div class="stub">
+          <a class="btn" target="_blank" rel="noopener" href="https://share.google/aK1VRSro1ewuqC7vE">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Get directions
+          </a>
+          <a class="cal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Sangeeth%20Night%20of%20Fayas%20%26%20Fathima&amp;dates=20261228T123000Z/20261228T163000Z&amp;location=Pumpkin%20Retreats&amp;details=Sangeeth%20Night%20of%20Muhammed%20Fayas%20Khan%20and%20Dr.%20Fathima%20Nazar.%20Directions%3A%20https%3A%2F%2Fshare.google%2FaK1VRSro1ewuqC7vE">Add to calendar</a>
+        </div>
+      </div>
+      <div class="ticket">
+        <div class="main">
+          <p class="admit">The celebration</p>
+          <p class="tname script">Reception</p>
+          <div class="row">
+            <div><p class="k">Date</p><p class="v">Tuesday<br>29 December 2026</p></div>
+            <div><p class="k">Time</p><p class="v">5:00 PM<br>to 8:00 PM</p></div>
+          </div>
+          <div class="venue"><p class="k">Venue</p><p class="v">Mar Baselios Gregorios Orthodox Church Parish Hall</p><p class="town">Chunakkara</p></div>
+        </div>
+        <div class="stub">
+          <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Mar+Baselios+Gregorios+Orthodox+Church+Parish+Hall+Chunakkara">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            Get directions
+          </a>
+          <a class="cal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Wedding%20Reception%20of%20Fayas%20%26%20Fathima&amp;dates=20261229T113000Z/20261229T143000Z&amp;location=Mar%20Baselios%20Gregorios%20Orthodox%20Church%20Parish%20Hall%2C%20Chunakkara&amp;details=Wedding%20reception%20of%20Muhammed%20Fayas%20Khan%20and%20Dr.%20Fathima%20Nazar">Add to calendar</a>
+        </div>
       </div>
     </div>
   </section>
 
   <section aria-labelledby="cd">
-    <p class="label">The music starts in</p>
+    <p class="label">The celebrations begin in</p>
     <h2 id="cd">Counting down</h2>
     <div class="count">
       <div><b id="d">0</b><small>days</small></div>
@@ -296,6 +343,13 @@ footer .lights{margin:2rem -16px 0; transform:scaleY(-1)}
         <div class="fld"><span>Number of guests</span>
           <div class="stepper"><button type="button" id="minus" aria-label="Fewer guests">−</button><output id="gcount" aria-live="polite">1</output><button type="button" id="plus" aria-label="More guests">+</button></div>
         </div>
+        <div class="fld"><span>Joining for</span>
+          <div class="evs">
+            <label class="chk"><input type="checkbox" id="evN" checked> Nikkah</label>
+            <label class="chk"><input type="checkbox" id="evS" checked> Sangeeth Night</label>
+            <label class="chk"><input type="checkbox" id="evR" checked> Reception</label>
+          </div>
+        </div>
       </div>
       <label class="fld"><span>Wishes for the couple <em>(optional)</em></span><textarea id="gmsg" rows="3" placeholder="Write a few words for Fayas &amp; Fathima"></textarea></label>
       <p class="err" id="err" role="alert"></p>
@@ -324,7 +378,7 @@ const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = id => document.getElementById(id);
 
 /* countdown */
-const EVENT = new Date('2026-12-28T18:00:00+05:30');
+const EVENT = new Date('2026-12-27T11:30:00+05:30');
 function tick(){
   let diff = Math.max(0, EVENT - new Date());
   const d = Math.floor(diff/864e5); diff -= d*864e5;
@@ -350,12 +404,15 @@ $('rsvpForm').addEventListener('submit', e => {
   const name = $('gname').value.trim();
   if (!choice){ $('err').textContent = 'Please choose whether you can attend.'; return; }
   if (!name){ $('err').textContent = 'Please enter your name.'; $('gname').focus(); return; }
-  const lines = ['RSVP for the Sangeeth Night of Fayas & Fathima (28 Dec, 6 PM)', '', 'Name: ' + name];
-  if (choice === 'yes') lines.push('Attending: Yes, count me in', 'Guests: ' + guests);
+  const lines = ['RSVP for the wedding celebrations of Fayas & Fathima', '', 'Name: ' + name];
+  if (choice === 'yes'){
+    const ev = [$('evN').checked && 'Nikkah (27 Dec)', $('evS').checked && 'Sangeeth Night (28 Dec)', $('evR').checked && 'Reception (29 Dec)'].filter(Boolean);
+    lines.push('Attending: Yes, count me in', 'Guests: ' + guests, 'Joining for: ' + (ev.length ? ev.join(', ') : 'Not sure yet'));
+  }
   else lines.push('Attending: Sorry, can\'t make it');
   const msg = $('gmsg').value.trim(); if (msg) lines.push('', 'Wishes: ' + msg);
   window.open('https://wa.me/' + RSVP_PHONE + '?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
-  $('t1').textContent = choice === 'yes' ? 'See you on the dance floor!' : 'Thank you!';
+  $('t1').textContent = choice === 'yes' ? 'See you there!' : 'Thank you!';
   $('t2').textContent = choice === 'yes' ? 'Your reply is ready in WhatsApp. Just press send.' : 'Your reply is ready in WhatsApp. Just press send. We\'ll miss you!';
   $('rsvpForm').hidden = true; $('thanks').hidden = false;
 });
